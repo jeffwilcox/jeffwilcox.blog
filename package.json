@@ -16,7 +16,7 @@
     "geist": "1.9.2",
     "gray-matter": "^4.0.3",
     "next": "16.4.6",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remark": "^15.0.1",
