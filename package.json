@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "geist": "1.9.2",
+    "geist": "1.10.0",
     "gray-matter": "^4.0.3",
     "next": "16.5.1",
     "postcss": "^8.5.34",
