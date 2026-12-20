@@ -16,8 +16,9 @@ exports the static site to `out/`, which the nginx container serves.
 
 Keep `next` and `eslint-config-next` on matching versions. ESLint remains on
 9 because the React, import, and accessibility plugins used by Next.js do not
-yet support ESLint 10. TypeScript remains on 6 because `typescript-eslint`
-does not yet support TypeScript 7. Node.js types track the Node.js 24 runtime.
+yet support ESLint 10. `npx tsc --noEmit` uses TypeScript 7; Next.js and
+`typescript-eslint` still load the TypeScript 6 API through the `typescript`
+compatibility alias. Node.js types track the Node.js 24 runtime.
 
 For dependency updates, start from the committed `package-lock.json` and use
 `--registry=https://registry.npmjs.org` on npm commands; do not change global npm
